@@ -1,9 +1,9 @@
 {
-  "last_activity": "2026-12-29T11:07:37Z",
-  "syncs_recorded": 4,
-  "last_new_releases": 2,
-  "latest_build": "4835",
-  "latest_version": "20261229.2",
-  "latest_commit": "eb7f0aeb3db0657a2faf934e78c40fdeee4ee660",
+  "last_activity": "2026-12-30T16:15:16Z",
+  "syncs_recorded": 5,
+  "last_new_releases": 3,
+  "latest_build": "4839",
+  "latest_version": "20261230.4",
+  "latest_commit": "de79bcce389f70dfc3f2046c636c14896d1bc6c9",
   "_note": "此文件由保活脚本自动维护，仅为产生 repository activity、防止 schedule workflow 因 60 天无活动被停用。安装包信息以 Releases 为准。"
 }
